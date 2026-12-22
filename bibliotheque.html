@@ -2,7 +2,7 @@
 *{box-sizing:border-box}body{margin:0;background:#101014;color:#f4f4f1;font:17px/1.55 Georgia,serif}main{max-width:1140px;margin:auto;padding:24px clamp(16px,4vw,46px) 60px}a{color:inherit;text-underline-offset:.22em}header{border-block:1px solid #806d40;margin:24px 0;padding:26px 0}h1,h2,b{color:#d9b65b}h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.08;margin:12px 0}p{max-width:74ch;margin:10px 0}small{letter-spacing:.09em;font-size:.79rem;text-transform:uppercase}form,#list{display:grid;gap:14px}form{grid-template-columns:2fr 1.3fr 1fr auto;align-items:end}label{min-width:0}input,select,button{display:block;width:100%;margin-top:5px;font:inherit;padding:10px;color:inherit;background:#101e40;border:1px solid #93805b;border-radius:6px;min-height:48px}button{cursor:pointer;font-weight:bold}button:hover,a:hover{color:#d9b65b}:focus-visible{outline:3px solid #d9b65b;outline-offset:3px}#list{grid-template-columns:repeat(auto-fit,minmax(min(100%,295px),1fr))}article{display:flex;flex-direction:column;padding:20px;background:#101e40;border-top:2px solid #d9b65b;overflow-wrap:anywhere}h2{font-size:1.19rem;line-height:1.35;margin:14px 0 22px}article a{margin-top:auto;font-size:.95rem}#count{margin:22px 0 12px}footer{margin-top:32px}[hidden]{display:none!important}@media(max-width:850px){form{grid-template-columns:1fr 1fr}}@media(max-width:520px){form{grid-template-columns:1fr}}
 </style></head><body><main id="haut"><a href="index.html">← Le Langage du Vivant</a><header><small>Du Jardin au Royaume · 21 décembre 2026</small><h1>Bibliothèque des références</h1><p>Explorez <b id="total">167 notices</b> réparties en <span id="themes">17</span> thèmes. Les liens ouvrent les études associées sur le portail. Ils ne donnent pas accès aux fichiers originaux.</p><p>Les titres sont abrégés. La date repère du catalogue peut indiquer l’archivage ou la publication. Le lien thématique ne signifie pas que l’étude cite la source.</p></header>
 <form id="controls" hidden><label>Titre ou étude<input type="search" id="q" placeholder="Papyrus 967, Qumrân, Tyr…"></label><label>Thème<select id="theme"><option value="">Tous les thèmes</option><option>Apocalypse</option><option>Assyrie et Babylone</option><option>Chronologie biblique</option><option>Chypre et Phénicie</option><option>Daniel</option><option>Égypte et Perse</option><option>Exode et sanctuaire</option><option>Ézéchiel</option><option>Israël et Canaan</option><option>Labrador et Côte-Nord</option><option>Manuscrits bibliques</option><option>Marianne et la République</option><option>Proche-Orient ancien</option><option>Rome et Byzance</option><option>Semence et Messie</option><option>Souveraineté et institutions</option><option>Tyr et Phénicie</option></select></label><label>Format d’origine<select id="format"><option value="">Tous</option><option>HTML</option><option>JPEG</option><option>PDF</option><option>Texte</option></select></label><button id="reset" type="button">Réinitialiser</button></form>
-<p id="count" aria-live="polite">167 notices</p><p id="empty" hidden>Aucune notice trouvée. Essayez un autre mot ou réinitialisez les filtres.</p><div id="list">
+<p id="selection" hidden><a id="permalink" style="color:#ffe3a3;display:inline-block;padding:10px 0"></a><br><small>Le lien conserve uniquement le thème choisi.</small></p><p id="count" aria-live="polite">167 notices</p><p id="empty" hidden>Aucune notice trouvée. Essayez un autre mot ou réinitialisez les filtres.</p><div id="list">
 <article data-theme="Manuscrits bibliques" data-format="PDF" data-date="1298"><small>Manuscrits bibliques</small><div>PDF · 1298</div><h2>BnF Hébreu 5 — Zalman Medaqdeq Pentateuque — Gallica btv1b10548410z</h2><a href="1BEK7pcDkRV9FHu2UgBeBC-D6z-gwGyW8.html">Étude · Écritures et promesse →</a></article>
 <article data-theme="Manuscrits bibliques" data-format="PDF" data-date="1811"><small>Manuscrits bibliques</small><div>PDF · 1811</div><h2>Engelbreth — Fragmenta Basmurico-Coptica</h2><a href="1BEK7pcDkRV9FHu2UgBeBC-D6z-gwGyW8.html">Étude · Écritures et promesse →</a></article>
 <article data-theme="Manuscrits bibliques" data-format="PDF" data-date="1909-1936"><small>Manuscrits bibliques</small><div>PDF · 1909-1936</div><h2>British Library — Codex Alexandrinus facsimiles 134-1 à 4 — Catalogue</h2><a href="1BEK7pcDkRV9FHu2UgBeBC-D6z-gwGyW8.html">Étude · Écritures et promesse →</a></article>
@@ -189,20 +189,32 @@ for(const key of ['theme','format']){
 el('total').textContent=items.length+' notices';
 el('themes').textContent=el('theme').length-1;
 el('controls').hidden=false;
-const lab='Labrador et Côte-Nord';
+const slug=t=>t==='Labrador et Côte-Nord'?'labrador':norm(t).replaceAll(' ','-');
+const themesById=new Map([...el('theme').options].map(o=>[slug(o.value),o.value]));
+function showLink(){
+ const theme=el('theme').value;
+ el('selection').hidden=!theme;
+ el('permalink').href='#'+slug(theme);
+ el('permalink').textContent='Lien direct · '+theme;
+ filter();
+}
 function applyThemeLink(){
- if(location.hash==='#labrador'){
-  el('theme').value=lab;
+ const key=location.hash.slice(1);
+ if(themesById.has(key)){
+  el('theme').value=themesById.get(key);
   el('q').value=el('format').value='';
  }
- filter();
+ showLink();
 }
 function updateFilters(){
- filter();
- if(location.hash==='#labrador' && el('theme').value!==lab)
-  history.replaceState(null,'',location.href.split('#')[0]);
+ const id=slug(el('theme').value);
+ if(location.hash.slice(1)!==id)
+  history.replaceState(null,'',location.href.split('#')[0]+(id?'#'+id:''));
+ showLink();
 }
 window.addEventListener('hashchange',applyThemeLink);
+el('permalink').onclick=e=>{e.preventDefault();applyThemeLink();el('theme').focus()};
+document.querySelector('footer a[href="#haut"]').onclick=e=>{e.preventDefault();window.scrollTo(0,0);el('q').focus({preventScroll:true})};
 el('controls').oninput=updateFilters;
 el('controls').onsubmit=e=>e.preventDefault();
 el('reset').onclick=()=>{for(const id of ['q','theme','format'])el(id).value='';updateFilters();el('q').focus()};
