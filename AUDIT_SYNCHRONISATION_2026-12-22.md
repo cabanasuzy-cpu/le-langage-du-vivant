@@ -29,6 +29,21 @@ Contrôle initial en lecture seule des fichiers GitHub et Google Drive. Aucun re
 
 **Règle de conservation :** préserver les sources, illustrations et textes existants ; distinguer N1/N2/N3 ; ne jamais confondre synchronisation et écrasement.
 
+
+## Deuxième passage du 22 décembre 2026
+
+Cinq pages existantes relues après enregistrement, onze sections dépliables et dix illustrations SVG reprises. Les chemins et fragments locaux des cinq pages ont été contrôlés dans le code. Les destinations externes, les interactions sur appareils et le déploiement restent à vérifier. Le relevé initial ci-dessous reste historique.
+
+- [La semence promise — sections 9 à 14](1mHdERT-0sqwY2soGKye1kzKa3TBdXjcJ.html)
+  - Mentions sans lien direct à contrôler — Ketura — six branches consolidées · Ismaël — douze princes · Séphora — époux de sang · C530 — Filiation et héritage · Schuach — pierres vivantes · Eaux, palmiers et Temple · Les deux fronts — Schuach · Schuach — deux appartenances
+- [La femme et Babylone — sortie et silence](1_M234q4Qq-nDQCt_x74POIWM2_ZwymeB.html)
+  - Mentions sans lien direct à contrôler — Les navigateurs en deuil et la voix du ciel
+- [Le rejeton d’Isaï — racine sainte](1V_Q61RrzNk-ueav3FRcNOMP3TyBMKX3u.html)
+  - Mentions sans lien direct à contrôler — La bannière des nations — Nes, élévation et rassemblement · lexique du Germe · Germe et racine de David · Racine sainte
+- [Les sept lampes — huile et Germe](1Qi40UUSUwvdvmtC-32g-gL3UwMmldpg4.html)
+  - Mentions sans lien direct à contrôler — Lin et lumignon · Dix vierges · Sept chandeliers · Onction · B10 — Huile, lumière et témoignage · C509/C519 — Sept arbres · C193 — Roues, yeux et cornes
+- [Les nations — renvoi au tableau existant](1YsRWwQh15PvR8G04bfkuhWhEVBnjH5E1.html)
+
 ## Inventaire du 22 décembre avant intégration de LV-R08
 
 Comparaison des 23 commits jusqu’à feef0c44, y compris le fichier initial. Le dépôt compte 173 fichiers dont 160 pages HTML et 9 images WebP. Le dossier source direct contient 273 fichiers HTML. Le rapprochement par identifiant donne 135 paires. Les 25 pages GitHub et 138 documents Drive sans correspondance directe peuvent inclure des index renommés, des archives ou des variantes. Ces chiffres ne mesurent pas les études manquantes.
