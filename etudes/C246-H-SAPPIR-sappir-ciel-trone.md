@@ -18,4 +18,19 @@ La répétition du **sappir** permet de rapprocher le ciel-trône, les visions d
 ## N3 — Limites
 Les textes ne précisent pas que le ciel, le trône et les fondements soient constitués du même minéral selon la minéralogie moderne. Distinguer **lexique ancien**, **couleur ou apparence perçue**, **typologie** et **identification minéralogique**. Apocalypse 4:3 ne nomme pas le saphir : il mentionne notamment un arc d'apparence émeraude. Conserver distincts le jaspe (Ésaïe 54:12 LXX ; Apocalypse 21:18–19) et le grec **ἄνθραξ** (Exode 28:18 LXX).
 
+## Contrôle philologique complémentaire — témoins hébreux et grecs
+
+| Passage | Hébreu / grec à comparer | Observation textuelle |
+|---|---|---|
+| Exode 24:10 | סַפִּיר (*sappir*) ; LXX : σάπφειρος (*sappheiros*) | La comparaison porte sur l'ouvrage ou pavé sous les pieds de Dieu, et sur sa pureté comparable au ciel. |
+| Ézéchiel 1:26 | אֶבֶן־סַפִּיר (*even-sappir*) ; LXX : λίθου σαπφείρου | Le trône a l'**apparence** d'une pierre de saphir : langage de vision, pas inventaire minéralogique. |
+| Ézéchiel 10:1 | אֶבֶן־סַפִּיר ; grec de la LXX à contrôler dans l'édition retenue | Le même rapprochement entre pierre et ressemblance d'un trône revient dans une seconde vision. |
+| Ésaïe 54:11 | סַפִּיר (*sappir*) | Les fondements sont associés à la pierre ; comparer précisément la LXX avant d'affirmer une équivalence lexicale verset par verset. |
+| Apocalypse 21:19 | σάπφειρος (*sappheiros*) | Le **deuxième** fondement est nommé saphir, dans une liste de pierres distinctes. |
+| Ésaïe 66:1 | הַשָּׁמַיִם כִּסְאִי (*hashamayim kis'i*) | « Le ciel est mon trône » : affirmation directe, indépendante de l'identification des pierres. |
+
+**N1.** Le mot hébreu *sappir* et le grec *sappheiros* présentent un rapprochement lexical documentable dans Exode 24:10 et Ézéchiel 1:26 ; Ésaïe 66:1 établit directement le rapport ciel–trône. **N2.** Le réseau de correspondances entre Exode, Ézéchiel, Ésaïe et Apocalypse est cohérent, mais chaque passage conserve sa fonction propre. **N3.** La nature exacte de la pierre antique, les variantes des témoins grecs et les correspondances minéralogiques modernes exigent un contrôle séparé ; ne pas confondre traduction antique et identification chimique.
+
+**Vérifications ouvertes :** comparer mot à mot Ésaïe 54:11–12 dans la Septante et le texte hébreu ; consulter les témoins grecs d'Ézéchiel 10:1 et leurs variantes avant toute conclusion sur une harmonisation ; relever les références précises des éditions critiques utilisées.
+
 Mise à jour : 23 décembre 2026. Cette note accompagne le document maître Drive et ne le remplace pas.
