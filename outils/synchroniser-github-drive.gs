@@ -8,9 +8,18 @@ const LV_SYNC = {
   branch: 'main',
   files: [
     {path: 'daniel-8.html', driveId: '1CFGXy9p-EFyz5CnC08vVGeZmyEes7Q-r',
-     name: 'daniel-8.html', expected: 'Daniel 8'}
+     name: 'daniel-8.html', expected: 'Daniel 8',
+     driveFingerprint: '481b83a6'}
   ]
 };
+function lvEmpreinte_(s) {
+  let h = 2166136261;
+  for (let i = 0; i < s.length; i++) {
+    h ^= s.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return (h >>> 0).toString(16).padStart(8, '0');
+}
 function verifierSynchronisation() { return lvSynchroniser_(false); }
 function synchroniserGithubVersDrive() { return lvSynchroniser_(true); }
 function lvSynchroniser_(write) {
@@ -34,6 +43,8 @@ function lvSynchroniser_(write) {
       log.push(item.path + ': mise à jour nécessaire (' + before.length + ' → ' + html.length + ' caractères)');
       continue;
     }
+    if (lvEmpreinte_(before) !== item.driveFingerprint)
+      throw new Error('Drive a changé depuis la vérification : écriture annulée pour ' + item.path);
     Drive.Files.update({}, item.driveId,
       Utilities.newBlob(html, 'text/html', item.name),
       {fields: 'id,name,mimeType,size'});
