@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Codex chromatique des deux semences</title>
+  <style>
+    :root{
+      --onyx:#101014;
+      --ophir:#D9B65B;
+      --diamond:#F4F4F1;
+      --laine:#FFFAFA;
+      --tekhelet:#34558B;
+      --cramoisi:#761E2B;
+      --pourpre:#5A2F5F;
+      --jaspe:#461321;
+      --saphir:#101E40;
+      --argent:#C9CCD4;
+      --bronze:#8C6239;
+      --olive:#586B2D;
+      --myrte:#3E5A46;
+      --cedre:#425A3A;
+      --or-fin:#D9B65B;
+      --rubis:#8D1F2D;
+      --hysope:#718E6A;
+      --eau:#264E73;
+      --lin:#E9E9E2;
+      --fer:#5B606A;
+      --argile:#8F6E5D;
+      --serpent-noir:#1A1A1E;
+      --fumee:#3C2F36;
+      --ecarlate:#8A2434;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--onyx);color:var(--diamond);font-family:Georgia, "Times New Roman", serif;line-height:1.55}
+    body{padding:24px}
+    .page{max-width:1100px;margin:0 auto}
+    .hero,.card,details,.swatch,.rule,.mini{background:rgba(255,255,255,.02);border:1px solid rgba(217,182,91,.25);border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+    .hero{padding:28px 26px;margin-bottom:22px;background:linear-gradient(135deg, rgba(52,85,139,.22), rgba(118,30,43,.20) 58%, rgba(90,47,95,.20));}
+    h1,h2,h3{color:var(--ophir);font-weight:700;line-height:1.2;margin-top:0}
+    h1{font-size:2rem;margin-bottom:8px}
+    h2{font-size:1.5rem;margin-bottom:12px}
+    h3{font-size:1.12rem;margin-bottom:8px}
+    .subtitle{font-style:italic;color:var(--diamond);opacity:.95;margin:0 0 14px 0}
+    .quote{font-style:italic;font-weight:700;border-left:4px solid var(--ophir);padding:10px 14px;margin:16px 0;background:rgba(255,255,255,.03)}
+    .lead{font-size:1.05rem}
+    .toc{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:18px}
+    .toc a,.pill{display:block;text-decoration:none;color:var(--diamond);padding:12px 14px;border-radius:12px;border:1px solid rgba(217,182,91,.18);background:rgba(255,255,255,.02)}
+    .toc a:hover{background:rgba(217,182,91,.08)}
+    .grid-2,.grid-3,.grid-4{display:grid;gap:16px}
+    .grid-2{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+    .grid-3{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+    .grid-4{grid-template-columns:repeat(auto-fit,minmax(180px,1fr))}
+    .section{margin:22px 0}
+    .card{padding:20px}
+    .row{display:flex;gap:16px;flex-wrap:wrap}
+    .axis{padding:18px;border-radius:16px;border:1px solid rgba(217,182,91,.28)}
+    .jardin{background:linear-gradient(180deg, rgba(52,85,139,.22), rgba(255,250,250,.05));}
+    .serpent{background:linear-gradient(180deg, rgba(118,30,43,.25), rgba(90,47,95,.16));}
+    .code{font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;font-size:.92rem;opacity:.96}
+    table{width:100%;border-collapse:collapse;margin-top:10px}
+    th,td{padding:10px 12px;border:1px solid rgba(217,182,91,.18);vertical-align:top}
+    th{color:var(--ophir);text-align:left;background:rgba(217,182,91,.06)}
+    .swatch{overflow:hidden}
+    .swatch-top{height:82px;border-bottom:1px solid rgba(217,182,91,.20)}
+    .swatch-body{padding:12px 14px}
+    .swatch-body h3{margin-bottom:4px}
+    .small{font-size:.94rem;opacity:.96}
+    .tiny{font-size:.84rem;opacity:.88}
+    details{padding:14px 16px}
+    details summary{cursor:pointer;color:var(--ophir);font-weight:700}
+    .badge{display:inline-block;padding:3px 8px;border-radius:999px;font-size:.78rem;border:1px solid rgba(217,182,91,.25);margin-right:6px}
+    .b-n1{background:rgba(52,85,139,.18)}
+    .b-n2{background:rgba(90,47,95,.20)}
+    .b-n3{background:rgba(118,30,43,.18)}
+    .rule{padding:16px}
+    .footer{margin:28px 0 10px;padding:18px;border-top:1px solid rgba(217,182,91,.20);font-size:.95rem}
+    .texture{position:relative}
+    .texture::after{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,.06), rgba(255,255,255,.03), rgba(0,0,0,.06));background-size:10px 10px, 100% 100%;mix-blend-mode:soft-light;pointer-events:none}
+    .navtop{position:sticky;top:0;z-index:10;background:rgba(16,16,20,.90);backdrop-filter:blur(8px);padding:8px 0 14px 0;margin-bottom:16px}
+    .navwrap{display:flex;gap:10px;overflow:auto;padding-bottom:4px}
+    .navwrap a{white-space:nowrap;text-decoration:none;color:var(--diamond);border:1px solid rgba(217,182,91,.20);padding:8px 12px;border-radius:999px;background:rgba(255,255,255,.02)}
+    .navwrap a:hover{background:rgba(217,182,91,.08)}
+    @media print{
+      body{padding:0;background:white;color:black}
+      .hero,.card,details,.swatch,.rule,.mini{box-shadow:none;border:1px solid #999}
+      .navtop{position:static;background:transparent}
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <div class="navtop">
+      <div class="navwrap">
+        <a href="#vision">Vision</a>
+        <a href="#matieres">4 matières identitaires</a>
+        <a href="#miroir">Miroir chromatique</a>
+        <a href="#jardin12">12 couleurs du Jardin</a>
+        <a href="#serpent9">9 couleurs du serpent</a>
+        <a href="#regles">Règles d’usage</a>
+        <a href="#lumiere-gemmes-atmosphere">Lumière et atmosphère</a>
+        <a href="#codification">Codification</a>
+        <a href="#integration">Intégration au portail</a>
+      </div>
+    </div>
+
+    <header class="hero" id="vision">
+      <h1>Codex chromatique des deux semences</h1>
+      <p class="subtitle">Le Langage du Vivant · Référentiel des couleurs, matières, teintes et usages symboliques</p>
+      <p class="lead">Ce codex sert de référence commune à l’ensemble du projet. Il distingue l’<strong>original divin</strong> de sa <strong>contrefaçon</strong>, sans attribuer une nature mauvaise à une couleur créée par Dieu. Il fixe les couleurs dominantes, les matières identitaires, les règles d’application graphique et la logique du miroir entre l’Arbre de vie et la Statue.</p>
+      <div class="quote">« Si vos péchés sont comme le cramoisi, ils deviendront blancs comme la neige ; s’ils sont rouges comme la pourpre, ils deviendront comme la laine. » — Ésaïe 1:18</div>
+      <div class="toc">
+        <a href="#matieres">I. Les quatre matières identitaires</a>
+        <a href="#miroir">II. Le miroir chromatique</a>
+        <a href="#jardin12">III. Les douze couleurs du Jardin</a>
+        <a href="#serpent9">IV. Les neuf couleurs du serpent</a>
+        <a href="#regles">V. Les règles d’application</a>
+        <a href="#codification">VI. Le système de codification</a>
+        <a href="#integration">VII. Intégration au portail</a>
+        <a href="#lumiere-gemmes-atmosphere">VIII. La lumière, les gemmes et l’atmosphère</a>
+      </div>
+    </header>
+
+    <section class="section grid-2" id="axes">
+      <div class="axis jardin card">
+        <h2>L’Arbre de vie — Semence du Jardin</h2>
+        <p><strong>Dominantes :</strong> laine blanc neige et Tekhelet.</p>
+        <p><strong>Fonctions :</strong> pureté, mémoire, sanctuaire, fidélité, présence divine, vie, restauration.</p>
+      </div>
+      <div class="axis serpent card">
+        <h2>La Statue — Semence du serpent</h2>
+        <p><strong>Dominantes :</strong> cramoisi et pourpre.</p>
+        <p><strong>Fonctions :</strong> contrefaçon, majesté usurpée, luxe corrompu, sang, jugement, souverainetés rebelles.</p>
+      </div>
+    </section>
+
+    <section class="section" id="matieres">
+      <div class="card">
+        <h2>I. Les quatre matières identitaires</h2>
+        <div class="grid-4">
+          <div class="swatch">
+            <div class="swatch-top texture" style="background:var(--laine);"></div>
+            <div class="swatch-body">
+              <h3>CC-001 · Laine blanc neige</h3>
+              <div class="small">צֶמֶר · <em>Tsemer</em></div>
+              <div class="code">#FFFAFA</div>
+              <p class="small">Texture laine · Blancheur neige. Axe dominant du Jardin.</p>
+              <p class="tiny"><span class="badge b-n1">N1</span> Ésaïe 1:18 · Daniel 7:9</p>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-top texture" style="background:var(--tekhelet);"></div>
+            <div class="swatch-body">
+              <h3>CC-002 · Tekhelet</h3>
+              <div class="small">תְּכֵלֶת · <em>Tekhelet</em></div>
+              <div class="code">#34558B</div>
+              <p class="small">Bleu du sanctuaire, du souvenir et des commandements.</p>
+              <p class="tiny"><span class="badge b-n1">N1</span> Exode 25:4 · Nombres 15:38</p>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-top texture" style="background:var(--cramoisi);"></div>
+            <div class="swatch-body">
+              <h3>CC-003 · Cramoisi</h3>
+              <div class="small">תּוֹלַעַת שָׁנִי · <em>Tola'at Shani</em></div>
+              <div class="code">#761E2B</div>
+              <p class="small">Teinte du sang, du péché, mais aussi du rituel et de la purification.</p>
+              <p class="tiny"><span class="badge b-n1">N1</span> Exode 25:4 · Ésaïe 1:18</p>
+            </div>
+          </div>
+          <div class="swatch">
+            <div class="swatch-top texture" style="background:var(--pourpre);"></div>
+            <div class="swatch-body">
+              <h3>CC-004 · Pourpre</h3>
+              <div class="small">אַרְגָּמָן · <em>Argaman</em></div>
+              <div class="code">#5A2F5F</div>
+              <p class="small">Royauté, autorité, gloire. Visuellement compris comme rencontre du Tekhelet et du cramoisi (N2 graphique), sans présumer une recette tinctoriale antique.</p>
+              <p class="tiny"><span class="badge b-n1">N1</span> Exode 28:5 · Apocalypse 17:4</p>
+            </div>
+          </div>
+        </div>
+        <details style="margin-top:16px">
+          <summary>Pourquoi ces quatre matières sont-elles centrales ?</summary>
+          <p>Parce qu’elles permettent de lire visuellement le livre entier. La laine blanc neige et le Tekhelet structurent l’axe de la restauration. Le cramoisi et le pourpre structurent l’axe de la contrefaçon, tout en rappelant que le modèle original vient d’abord de Dieu. Le même matériau peut être saint dans le Tabernacle et détourné dans Babylone : c’est précisément ce miroir qui doit rester visible.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="miroir">
+      <div class="card">
+        <h2>II. Le miroir chromatique des deux semences</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Élément</th>
+              <th>Original divin</th>
+              <th>Miroir détourné</th>
+              <th>Niveau</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Laine blanc neige</td>
+              <td>Pureté, justice, robes blanchies</td>
+              <td>Blancheur apparente, sépulcres blanchis</td>
+              <td>N2</td>
+            </tr>
+            <tr>
+              <td>Tekhelet</td>
+              <td>Souvenir des commandements, sanctuaire</td>
+              <td>Apparence d’autorité sacrée, imitation liturgique</td>
+              <td>N2</td>
+            </tr>
+            <tr>
+              <td>Cramoisi</td>
+              <td>Sang rituel, purification, fil rouge de la rédemption</td>
+              <td>Péché, violence, sang innocent versé</td>
+              <td>N2</td>
+            </tr>
+            <tr>
+              <td>Pourpre</td>
+              <td>Royauté et gloire légitimes</td>
+              <td>Majesté impériale usurpée, luxe corrompu</td>
+              <td>N2</td>
+            </tr>
+            <tr>
+              <td>Or d’Ophir</td>
+              <td>Gloire, sanctuaire, splendeur du Roi</td>
+              <td>Richesse orgueilleuse, tête d’or, Babylone</td>
+              <td>N2</td>
+            </tr>
+            <tr>
+              <td>Jaspe grenat</td>
+              <td>Gloire divine et parure de la cité</td>
+              <td>Parure séduisante des pouvoirs terrestres</td>
+              <td>N2</td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="small" style="margin-top:14px"><span class="badge b-n1">N1</span> Les couleurs, matières et pierres explicitement nommées par l’Écriture. <span class="badge b-n2">N2</span> Leurs correspondances typologiques. <span class="badge b-n3">N3</span> Les rapprochements historiques ou iconographiques restant à démontrer.</p>
+      </div>
+    </section>
+
+    <section class="section" id="jardin12">
+      <div class="card">
+        <h2>III. Les douze couleurs du Jardin au Royaume</h2>
+        <p>La palette du Jardin est dominée par la <strong>laine blanc neige</strong> et le <strong>Tekhelet</strong>. Les autres couleurs servent à distinguer les branches d’étude tout en restant dans une logique de restauration, de sanctuaire, de vie et de gloire divine.</p>
+        <div class="grid-4">
+          <div class="swatch"><div class="swatch-top" style="background:var(--laine)"></div><div class="swatch-body"><h3>J-01 Laine neige</h3><div class="code">#FFFAFA</div><p class="tiny">Pureté, rédemption, vainqueur.</p></div></div>
+          <div class="swatch"><div class="swatch-top" style="background:var(--tekhelet)"></div><div class="swatch-body"><h3>J-02 Tekhelet</h3><div class="code">#34558B</div><p class="tiny">Souvenir, commandements, sanctuaire.</p></div></div>
+          <div class="swatch"><div class="swatch-top" style="background:var(--saphir)"></div><div class="swatch-body"><h3>J-03 Saphir</h3><div class="code">#101E40</div><p class="tiny">Trône, ciel, profondeur.</p></div></div>
+          <div class="swatch"><div class="swatch-top" style="background:var(--or-fin)"></div><div class="swatch-body"><h3>J-04 Or d’Ophir</h3><div class="code">#D9B65B</div><p class="tiny">Titres, gloire, royauté du Messie.</p></div></div>
+          <div class="swatch"><div class="swatch-top" style="background:var(--olive)"></div><div class="swatch-body"><h3>J-05 Olivier</h3><div class="code">#586B2D</div><p class="tiny">Onction, huile, fidélité.</p></div></div>
+          <div class="swatch"><div class="swatch-top" style="background:var(--myrte)"></div><div class="swatch-body"><h3>J-06 Myrte</h3><div class="code">#3E5A46</div><p class="tiny">Restauration, Soukka, abri.</p></div></div>
+          <div class="swatch"><div class="swatch-top" style="background:var(--cedre)"></div><div class="swatch-body"><h3>J-07 Cèdre</h3><div class="code">#425A3A</div><p class="tiny">Force, arbre planté, sanctuaire.</p></div></div>
+          <div class="swatch"><div class="swatch-top" style="background:var(--eau)"></div><div class="swatch-body"><h3>J-08 Eaux vives</h3><div class="code">#264E73</div><p class="tiny">Fleuves, vie, purification.</p></div></div>
+          <div class="swatch"><div class="swatch-top" style="background:var(--lin)"></div><div class="swatch-body"><h3>J-09 Fin lin</h3><div class="code">#E9E9E2</div><p class="tiny">Épouse, justice, vêtements blancs.</p></div></div>
+          <div class="swatch"><div class="swatch-top" style="background:var(--argent)"></div><div class="swatch-body"><h3>J-10 Argent</h3><div class="code">#C9CCD4</div><p class="tiny">Rachat, prix, pureté réfléchie.</p></div></div>
+          <div class="swatch"><div class="swatch-top" style="background:var(--hysope)"></div><div class="swatch-body"><h3>J-11 Hysope</h3><div class="code">#718E6A</div><p class="tiny">Purification, aspersion.</p></div></div>
+          <div class="swatch"><div class="swatch-top" style="background:var(--bronze)"></div><div class="swatch-body"><h3>J-12 Airain</h3><div class="code">#8C6239</div><p class="tiny">Autel, jugement juste, traversée.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="serpent9">
+      <div class="card">
+        <h2>IV. Les neuf couleurs de la semence du serpent</h2>
+        <p>La palette du serpent est dominée par le <strong>cramoisi</strong>, avec le <strong>pourpre</strong> comme couleur structurante des souverainetés terrestres, cultuelles et impériales. Cette palette sert à rendre visible la contrefaçon, la confusion, l’orgueil et les strates de la Statue.</p>
+        <div class="grid-3">
+          <div class="swatch"><div class="swatch-top" style="background:var(--cramoisi)"></div><div class="swatch-body"><h3>S-01 Cramoisi</h3><div class="code">#761E2B</div><p class="tiny">Couleur dominante : péché, sang, violence.</p></div></div>
+          <div class="swatch"><div class="swatch-top" style="background:var(--pourpre)"></div><div class="swatch-body"><h3>S-02 Pourpre</h3><div class="code">#5A2F5F</div><p class="tiny">Royauté contrefaite, empire, Babylone.</p></div></div>
+          <div class="swatch"><div class="swatch-top" style="background:var(--jaspe)"></div><div class="swatch-body"><h3>S-03 Jaspe grenat</h3><div class="code">#461321</div><p class="tiny">Parure sombre, Tyr, profondeur du jugement.</p></div></div>
+          <div class="swatch"><div class="swatch-top" style="background:var(--fer)"></div><div class="swatch-body"><h3>S-04 Fer</h3><div class="code">#5B606A</div><p class="tiny">Royaumes durs, domination, brisure.</p></div></div>
+          <div class="swatch"><div class="swatch-top" style="background:var(--argile)"></div><div class="swatch-body"><h3>S-05 Argile</h3><div class="code">#8F6E5D</div><p class="tiny">Fragilité mêlée, humanité sans cohésion.</p></div></div>
+          <div class="swatch"><div class="swatch-top" style="background:var(--serpent-noir)"></div><div class="swatch-body"><h3>S-06 Noir serpent</h3><div class="code">#1A1A1E</div><p class="tiny">Ténèbres, abîme, dissimulation.</p></div></div>
+          <div class="swatch"><div class="swatch-top" style="background:var(--fumee)"></div><div class="swatch-body"><h3>S-07 Fumée</h3><div class="code">#3C2F36</div><p class="tiny">Brouillard, confusion, ascension contrefaite.</p></div></div>
+          <div class="swatch"><div class="swatch-top" style="background:var(--ecarlate)"></div><div class="swatch-body"><h3>S-08 Écarlate</h3><div class="code">#8A2434</div><p class="tiny">Bête écarlate, luxe, séduction.</p></div></div>
+          <div class="swatch"><div class="swatch-top" style="background:var(--or-fin)"></div><div class="swatch-body"><h3>S-09 Or terrestre</h3><div class="code">#D9B65B</div><p class="tiny">Gloire empruntée, richesse orgueilleuse.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="regles">
+      <div class="card">
+        <h2>V. Règles d’application</h2>
+        <div class="grid-2">
+          <div class="rule">
+            <h3>Règles communes permanentes</h3>
+            <ul>
+              <li><strong>Police :</strong> Georgia partout.</li>
+              <li><strong>Fond général :</strong> Onyx <span class="code">#101014</span>.</li>
+              <li><strong>Titres et sous-titres :</strong> Or d’Ophir, gras.</li>
+              <li><strong>Texte courant :</strong> Diamant <span class="code">#F4F4F1</span>.</li>
+              <li><strong>Citations :</strong> Diamant, gras italique.</li>
+              <li><strong>Boutons :</strong> fond foncé selon la couleur thématique, texte Diamant gras, contour Onyx.</li>
+            </ul>
+          </div>
+          <div class="rule">
+            <h3>Règles du miroir</h3>
+            <ul>
+              <li>Le même matériau peut apparaître du côté de Dieu et du côté de la contrefaçon.</li>
+              <li>La différence ne vient pas d’abord de la couleur elle-même, mais de <strong>l’usage, de l’autorité et du contexte</strong>.</li>
+              <li>Le Jardin privilégie les matières de restauration et de lumière.</li>
+              <li>La Statue détourne ces mêmes signes vers l’orgueil, la domination et la confusion.</li>
+            </ul>
+          </div>
+        </div>
+        <table>
+          <thead><tr><th>Support</th><th>Règle recommandée</th></tr></thead>
+          <tbody>
+            <tr><td>Portail maître</td><td>Deux entrées principales : Jardin (laine + Tekhelet) et Statue (cramoisi + pourpre).</td></tr>
+            <tr><td>Menus</td><td>Couleur de fond foncée selon la section, texte Diamant, titres Or d’Ophir.</td></tr>
+            <tr><td>Tableaux</td><td>Ligne d’en-tête Or d’Ophir sur fond sombre ; accents chromatiques pour distinguer les deux axes.</td></tr>
+            <tr><td>Diagrammes</td><td>Conserver le fond Onyx ; employer la palette du Jardin ou du serpent selon le sens de la carte.</td></tr>
+            <tr><td>Illustrations</td><td>Encadrer avec une couleur cohérente à l’axe ; rendre la source cliquable sur l’image ou à proximité immédiate.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="codification">
+      <div class="card">
+        <h2>VI. Système de codification</h2>
+        <p>Chaque couleur, matière, pierre ou métal peut recevoir un identifiant stable pour le travail interconnecté entre les fichiers HTML.</p>
+        <table>
+          <thead><tr><th>Préfixe</th><th>Usage</th><th>Exemple</th></tr></thead>
+          <tbody>
+            <tr><td><span class="code">CC</span></td><td>Couleur / matière du codex</td><td><span class="code">CC-003</span> · Cramoisi</td></tr>
+            <tr><td><span class="code">J</span></td><td>Palette du Jardin</td><td><span class="code">J-02</span> · Tekhelet</td></tr>
+            <tr><td><span class="code">S</span></td><td>Palette du serpent</td><td><span class="code">S-02</span> · Pourpre</td></tr>
+            <tr><td><span class="code">N1</span></td><td>Donnée biblique explicite</td><td><span class="code">N1</span> · Exode 25:4</td></tr>
+            <tr><td><span class="code">N2</span></td><td>Correspondance typologique</td><td><span class="code">N2</span> · Miroir chromatique</td></tr>
+            <tr><td><span class="code">N3</span></td><td>Hypothèse ou rapprochement à démontrer</td><td><span class="code">N3</span> · Transmission historique incertaine</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="section" id="integration">
+      <div class="card">
+        <h2>VII. Intégration proposée au portail</h2>
+        <div class="grid-3">
+          <div class="mini card">
+            <h3>1. Portail maître</h3>
+            <p>Ajouter un accès direct intitulé <strong>Codex chromatique</strong> dans la documentation ou les référentiels.</p>
+          </div>
+          <div class="mini card">
+            <h3>2. B10 — Synthèse</h3>
+            <p>Créer un renvoi vers le codex à partir de la section sur le miroir des deux semences.</p>
+          </div>
+          <div class="mini card">
+            <h3>3. Dossiers détaillés</h3>
+            <p>Éviter les répétitions : chaque dossier renvoie au codex pour les couleurs, au lieu de recréer la charte partout.</p>
+          </div>
+        </div>
+        <details style="margin-top:16px">
+          <summary>Faut-il en faire un codex ?</summary>
+          <p><strong>Oui</strong>, parce que le projet a désormais besoin d’un référentiel autonome, stable et transversal. Une simple note dispersée dans plusieurs études deviendrait vite redondante. Un codex permet de centraliser les définitions, de normaliser les usages et de rendre visible la logique du miroir dans tout le livre.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="section" id="lumiere-gemmes-atmosphere" style="scroll-margin-top:8rem">
+      <div class="card">
+        <h2>VIII. La lumière, les gemmes et l’atmosphère</h2>
+        <p>Pour lire une vision et la représenter, suivre la lumière depuis sa source, à travers la matière, jusque dans les reflets et l’atmosphère.</p>
+        <ol>
+          <li><strong>Source.</strong> Dieu est un feu dévorant et habite une lumière inaccessible. Le Christ est l’image du Dieu invisible. La gloire de Dieu éclaire la cité et l’Agneau en est le flambeau (Hébreux 12:29, 1 Timothée 6:16, Colossiens 1:15 et Apocalypse 21:23).</li>
+          <li><strong>Matière.</strong> Daniel compare le corps de l’homme vêtu de lin au <em>tarshish</em> et Ézéchiel emploie ce mot pour les roues (Daniel 10:5–6 et Ézéchiel 1:16). Jean compare l’éclat de la cité à un jaspe clair comme du cristal (Apocalypse 21:11). Une gemme transparente laisse distinguer les formes. Une matière translucide transmet la clarté en diffusant la lumière. Dans les deux cas, la matière peut en modifier la couleur apparente.</li>
+          <li><strong>Passage de la lumière.</strong> Jésus appelle l’œil la lampe du corps (Matthieu 6:22–23). Jean identifie les sept lampes de feu et les sept yeux de l’Agneau aux sept Esprits de Dieu (Apocalypse 4:5 et 5:6). Pour l’image, une lumière blanche intérieure peut se répandre par sept ouvertures translucides. Les teintes se révèlent aux arêtes et dans les reflets.</li>
+          <li><strong>Atmosphère et ténèbres.</strong> Le visage rayonne comme le soleil dans sa force (Apocalypse 1:16). Ézéchiel compare la clarté autour de la figure à l’arc dans la nuée (Ézéchiel 1:27–28). Observer les couleurs sur les surfaces proches et lointaines. Là où aucune lumière n’atteint l’œil, les couleurs cessent d’être visibles.</li>
+        </ol>
+        <h3>Repères pour les illustrations</h3>
+        <p><strong>Lampe à l’huile d’olive.</strong> L’observation de Suzy donne trois repères visuels : un cœur blanc doré, un mince intervalle plus sombre et une clarté irisée où apparaît du vert. Pour comparer deux éclairages, garder le même sujet et le même point de vue.</p>
+        <p><strong>Palette et lisibilité.</strong> Employer un fond foncé et des textes pâles issus de la palette. La laine décrit une texture et le blanc neige (#FFFAFA) sa couleur. Pour l’effet diamant, utiliser du cristal transparent et des reflets blancs. Le vert olivine pâle (#C5D98A) reste une teinte d’essai pour le <em>tarshish</em>.</p>
+        <p><strong>N1</strong> désigne ce que le texte décrit ou identifie explicitement. <strong>N2</strong> indique un rapprochement entre passages. <strong>N3</strong> indique une proposition visuelle ou une hypothèse, comme les sept ouvertures, le <em>tarshish</em> représenté en olivine ou le jaspe rouge évoquant le sang de l’Agneau.</p>
+        <p><a href="https://drive.google.com/file/d/1Xnxr5sHZ_IRZe01vhukOakbsFiQUJmOS/view">Illustration · Sion, trône et Arbre de vie</a> · <a href="https://drive.google.com/file/d/1e7w76Jb7us1xzfXY5OdNgmd_-3M0A-Xx/view#b10-cartes-retrouvees">Cartes associées · Du Jardin au Royaume</a></p>
+      </div>
+    </section>
+
+    <footer class="footer"><p><a style="color:#D9B65B" href="https://drive.google.com/file/d/1WozmPth0KnR1GC0F0mEGeyEu7q4f8uGT/view">Portail maître</a> · <a style="color:#D9B65B" href="https://drive.google.com/file/d/1e7w76Jb7us1xzfXY5OdNgmd_-3M0A-Xx/view">B10 — Synthèse des deux semences</a></p>
+      <p><strong>État du fichier :</strong> Référentiel initial du 26 novembre 2026. Les codes numériques sont des approximations graphiques, non des mesures archéologiques. Les palettes éditoriales ne sont pas les listes de pierres d’Apocalypse 21 et d’Ézéchiel 28.</p>
+      <p><strong>Rappel méthodologique :</strong> N1 = texte biblique explicite ; N2 = correspondances ; N3 = hypothèses et pistes historiques à démontrer.</p>
+    </footer>
+  </div>
+<details id="lv-mineraux-lvr09-r10-20261201" style="font-family:Georgia,serif;background:#101014;color:#F4F4F1;border:1px solid #665538;border-radius:8px;padding:14px;margin:16px 0"><summary style="color:#D9B65B!important;font-weight:bold">LV-R09/R10 — Les douze et neuf pierres, Benjamin et les fondements</summary><p style="font-family:Georgia,serif;color:#F4F4F1">Raccordements : <a href="https://drive.google.com/file/d/1yO9kpW1hNhS4m907KM-TUkOpPpZ6ozyr/view#lv-textiles-sanctuaire-20261201">Textiles bibliques : lexique et contextes</a> · <a href="https://drive.google.com/file/d/1pQQ5LfFr2VRP2kDHY3qTrouvjvPbhtW0/view#pierres-precieuses-20261129">Miroir des pierres précieuses</a>.</p><p>Contrôle LV-R09/R10 : neuf pierres dans Ézéchiel massorétique, douze dans le grec édité. Les trois termes absents sont leshem, shevo, achlamah. Benjamin–yashfeh est une tradition rabbinique ; iaspis correspond au rang 6 de l’Exode grec, non au rang 12. Les couleurs historiques du codex restent inchangées. Consulter la collation pour le tableau et les sources.</p><nav><a style="display:block;color:#F4F4F1!important;background:#101E40;padding:8px" href="https://drive.google.com/file/d/1sXF4bk9o30mHAxrhIkxu9q7sLcrGXhru/view#lv-mineraux-lvr09-r10-20261201">Collation LV-R09/R10</a><a style="display:block;color:#F4F4F1!important;background:#101E40;padding:8px" href="https://drive.google.com/file/d/1Qp0WOzyMB7g981lMYKSDfkHAF54u0hnO/view#lv-mineraux-lvr09-r10-20261201">Pierres, tribus et êtres vivants</a><a style="display:block;color:#F4F4F1!important;background:#101E40;padding:8px" href="https://drive.google.com/file/d/11jjyB6f4SsHXnr70WzKp-2YH_AD0-T2V/view#lv-mineraux-lvr09-r10-20261201">Codex chromatique</a></nav></details></body>
+</html>
