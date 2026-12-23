@@ -37,4 +37,15 @@ Les textes ne précisent pas que le ciel, le trône et les fondements soient con
 
 Référentiel canonique : [Codex chromatique des deux semences](https://drive.google.com/file/d/11jjyB6f4SsHXnr70WzKp-2YH_AD0-T2V/view). Le document HTML maître Drive applique à la sous-section C246-H-SAPPIR : **Onyx** `#101014` (base), **Saphir** `#101E40` (fond de la fiche), **Tekhelet** `#34558B` (accent), **Or d’Ophir** `#D9B65B` (titres), **Diamant** `#F4F4F1` (texte), police Georgia. Les distinctions N1/N2/N3 ont des bordures différenciées. Les couleurs constituent un code de lecture graphique, et non une preuve minéralogique ou une équivalence textuelle.
 
+## Contrôle transversal — pectoral et fondements
+
+Source de comparaison conservée dans Drive : [Collation des douze pierres, Exode–Apocalypse](https://drive.google.com/file/d/1sXF4bk9o30mHAxrhIkxu9q7sLcrGXhru/view).
+
+- **N1 — Exode 28:18 :** dans la liste hébraïque du pectoral, **סַפִּיר (*sappir*)** figure en cinquième position (deuxième pierre de la deuxième rangée). **Apocalypse 21:19** nomme **σάπφειρος (*sappheiros*)** au deuxième fondement de la muraille. Les positions ne coïncident pas.
+- **N1 — Exode 28:21 :** les douze pierres portent les noms des fils d'Israël, mais le passage ne fournit pas, à lui seul, une attribution nominative certaine de chaque pierre à une tribu précise.
+- **N2 :** rapprocher le pectoral, les visions du trône et les fondements de la cité comme un réseau de motifs, sans transformer ce rapprochement en équivalence de rangs.
+- **N3 :** vérifier séparément l'ordre des gemmes et les noms grecs dans la Septante ; ne pas assimiler mécaniquement la cinquième pierre hébraïque à la deuxième pierre d'Apocalypse.
+
+**Codex chromatique :** *saphir* J-03 `#101E40` pour la thématique ; *Tekhelet* J-02 `#34558B` pour le sanctuaire ; *Or d'Ophir* J-04 `#D9B65B` pour les titres ; fond Onyx `#101014`, texte Diamant `#F4F4F1`. La palette est un langage éditorial, pas une démonstration philologique.
+
 Mise à jour : 23 décembre 2026. Cette note accompagne le document maître Drive et ne le remplace pas.
