@@ -33,4 +33,8 @@ Les textes ne précisent pas que le ciel, le trône et les fondements soient con
 
 **Vérifications ouvertes :** comparer mot à mot Ésaïe 54:11–12 dans la Septante et le texte hébreu ; consulter les témoins grecs d'Ézéchiel 10:1 et leurs variantes avant toute conclusion sur une harmonisation ; relever les références précises des éditions critiques utilisées.
 
+## Application du codex chromatique (23 décembre 2026)
+
+Référentiel canonique : [Codex chromatique des deux semences](https://drive.google.com/file/d/11jjyB6f4SsHXnr70WzKp-2YH_AD0-T2V/view). Le document HTML maître Drive applique à la sous-section C246-H-SAPPIR : **Onyx** `#101014` (base), **Saphir** `#101E40` (fond de la fiche), **Tekhelet** `#34558B` (accent), **Or d’Ophir** `#D9B65B` (titres), **Diamant** `#F4F4F1` (texte), police Georgia. Les distinctions N1/N2/N3 ont des bordures différenciées. Les couleurs constituent un code de lecture graphique, et non une preuve minéralogique ou une équivalence textuelle.
+
 Mise à jour : 23 décembre 2026. Cette note accompagne le document maître Drive et ne le remplace pas.
