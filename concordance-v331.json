@@ -1,0 +1,34 @@
+{
+  "version": 331,
+  "auteur": "Shoshanna SUKKOT",
+  "sources": [
+    {
+      "id": "1pHXjMkErwd28HP5_gRYIo2b8lN6fcj9B",
+      "md5": "d875ebb2e4a9469e4064128050fcaffc",
+      "statut": "30 chapitres déjà publiés C454–C483"
+    },
+    {
+      "id": "1YcOvmPU9-qPAHnqEohMUgt2BH0MOO7zW",
+      "md5": "dae3f7a92eff41deead60a645124e7f0",
+      "statut": "note C472 restaurée en contexte, matrice ancienne non actuelle"
+    },
+    {
+      "id": "1qQXlIVgqL89Yp3kdMMtDU4pHEBHtOw4e",
+      "md5": "88edc9da24f9e8e483fda29c65eaa680",
+      "statut": "4 contrôles et suivi du 23 décembre restaurés"
+    },
+    {
+      "id": "141zDWyuiVI1Swirl9XltSLmXSQUNhsIO",
+      "md5": "b2699024d7366c5cd5053091a9a16962",
+      "statut": "tableau Pline intégré"
+    },
+    {
+      "id": "1xA5ajulCr1QMpSaZ7yMnUm5sOQAZCff3",
+      "md5": "80c662dae6b1e6a6e9886671de5ac869",
+      "statut": "tableau couleurs intégré"
+    }
+  ],
+  "destination": "https://etudes-langage-du-vivant.cabanasuzy.chatgpt.site/etudes/1qQXlIVgqL89Yp3kdMMtDU4pHEBHtOw4e.html",
+  "c472": "https://etudes-langage-du-vivant.cabanasuzy.chatgpt.site/etudes/1NSg53V8w9ZomeltjWiepNR3htU2D9-1R.html#c472-concordance-pectorale-20261108",
+  "codex": "J-02 Tekhelet et J-03 Saphir"
+}
