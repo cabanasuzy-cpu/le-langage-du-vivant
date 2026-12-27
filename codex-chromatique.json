@@ -1,0 +1,97 @@
+{
+  "source_drive": "11jjyB6f4SsHXnr70WzKp-2YH_AD0-T2V",
+  "source_md5": "960a0ca2aa7cb759b834cea415902146",
+  "autrice": "Shoshanna SUKKOT",
+  "fond": "#101014",
+  "texte": "#F4F4F1",
+  "titres": "#D9B65B",
+  "police": "Georgia",
+  "jardin": {
+    "J-01": {
+      "nom": "Laine neige",
+      "couleur": "#FFFAFA"
+    },
+    "J-02": {
+      "nom": "Tekhelet",
+      "couleur": "#34558B"
+    },
+    "J-03": {
+      "nom": "Saphir",
+      "couleur": "#101E40"
+    },
+    "J-04": {
+      "nom": "Or d’Ophir",
+      "couleur": "#D9B65B"
+    },
+    "J-05": {
+      "nom": "Olivier",
+      "couleur": "#586B2D"
+    },
+    "J-06": {
+      "nom": "Myrte",
+      "couleur": "#3E5A46"
+    },
+    "J-07": {
+      "nom": "Cèdre",
+      "couleur": "#425A3A"
+    },
+    "J-08": {
+      "nom": "Eaux vives",
+      "couleur": "#264E73"
+    },
+    "J-09": {
+      "nom": "Fin lin",
+      "couleur": "#E9E9E2"
+    },
+    "J-10": {
+      "nom": "Argent",
+      "couleur": "#C9CCD4"
+    },
+    "J-11": {
+      "nom": "Hysope",
+      "couleur": "#718E6A"
+    },
+    "J-12": {
+      "nom": "Airain",
+      "couleur": "#8C6239"
+    }
+  },
+  "serpent": {
+    "S-01": {
+      "nom": "Cramoisi",
+      "couleur": "#761E2B"
+    },
+    "S-02": {
+      "nom": "Pourpre",
+      "couleur": "#5A2F5F"
+    },
+    "S-03": {
+      "nom": "Jaspe grenat",
+      "couleur": "#461321"
+    },
+    "S-04": {
+      "nom": "Fer",
+      "couleur": "#5B606A"
+    },
+    "S-05": {
+      "nom": "Argile",
+      "couleur": "#8F6E5D"
+    },
+    "S-06": {
+      "nom": "Noir serpent",
+      "couleur": "#1A1A1E"
+    },
+    "S-07": {
+      "nom": "Fumée",
+      "couleur": "#3C2F36"
+    },
+    "S-08": {
+      "nom": "Écarlate",
+      "couleur": "#8A2434"
+    },
+    "S-09": {
+      "nom": "Or terrestre",
+      "couleur": "#D9B65B"
+    }
+  }
+}
