@@ -1,0 +1,164 @@
+{
+  "version": 333,
+  "auteur": "Shoshanna SUKKOT",
+  "source": "Carnet de recherche B05, contrôles du 21 décembre 2026. Les notes personnelles, cases et liens privés sont exclus.",
+  "repères": [
+    {
+      "n": 3,
+      "ancre": "lv-b05-lion-aile-walters-42446-20261111",
+      "nouvelle_ancre": "b05-r3-controle-20261221"
+    },
+    {
+      "n": 8,
+      "ancre": "lv-b05-planches-visuelles-20261111",
+      "nouvelle_ancre": "b05-r8-controle-20261221"
+    },
+    {
+      "n": 16,
+      "ancre": "lv-b05-4q242-confrontation-editions-20261112",
+      "nouvelle_ancre": "b05-r16-controle-20261221"
+    },
+    {
+      "n": 21,
+      "ancre": "lv-b05-daniel2-daniel7-tete-or-lion-20261112",
+      "nouvelle_ancre": "b05-r21-controle-20261221"
+    },
+    {
+      "n": 23,
+      "ancre": "lv-b05-hypothese-medes-perses-distincts-20261112",
+      "nouvelle_ancre": "b05-r23-controle-20261221"
+    },
+    {
+      "n": 24,
+      "ancre": "lv-b05-darius-mede-chronologie-20261112",
+      "nouvelle_ancre": "b05-r24-controle-20261221"
+    },
+    {
+      "n": 25,
+      "ancre": "lv-b05-nabonide-ugbaru-gubaru-darius-20261112",
+      "nouvelle_ancre": "b05-r25-controle-20261221"
+    },
+    {
+      "n": 26,
+      "ancre": "lv-b05-chronique-nabonide-col-iii-15-22-controle-20261112",
+      "nouvelle_ancre": "b05-r26-controle-20261221"
+    },
+    {
+      "n": 27,
+      "ancre": "lv-b05-chronique-nabonide-ug-gu-editions-20261112",
+      "nouvelle_ancre": "b05-r27-controle-20261221"
+    },
+    {
+      "n": 28,
+      "ancre": "lv-b05-nabonide-graphies-editions-collation-20261112",
+      "nouvelle_ancre": "b05-r28-controle-20261221"
+    },
+    {
+      "n": 29,
+      "ancre": "lv-b05-bm35382-edition-photo-copie-controle-20261112",
+      "nouvelle_ancre": "b05-r29-controle-20261221"
+    },
+    {
+      "n": 30,
+      "ancre": "lv-b05-ugbaru-gubaru-historiographie-20261112",
+      "nouvelle_ancre": "b05-r30-controle-20261221"
+    },
+    {
+      "n": 31,
+      "ancre": "lv-b05-gubaru-attestations-535-525-20261112",
+      "nouvelle_ancre": "b05-r31-controle-20261221"
+    }
+  ],
+  "passerelles": [
+    "b05-ours-belier-20261221",
+    "b05-trois-cotes-20261221"
+  ],
+  "sources_archivées": [
+    {
+      "id": "10DfFsHSQIXXbS7qzrvwRDiTrK7Y-UP2k",
+      "public": true,
+      "title": "1861 - Hemeroteca Digital - Archivo Pittoresco vol.4 no 32 - Ninive page 252.pdf",
+      "error": false
+    },
+    {
+      "id": "1Bd6sMYX7_RwWKjDKHWJOtzs9VEkZ28Nu",
+      "public": true,
+      "title": "2018 - RINAP 5-1 - Novotny Jeffers - Inscriptions Assurbanipal et derniers rois Assyrie 668-612 av JC.pdf",
+      "error": false
+    },
+    {
+      "id": "1FCMRIUHTOk7H8z_GB0fqJDn1FqrECVsx",
+      "public": true,
+      "title": "2023 - RINAP 5-3 - Novotny Jeffers Frame - Inscriptions Assurbanipal et derniers rois Assyrie 668-612 av JC.pdf",
+      "error": false
+    },
+    {
+      "id": "1Fyb5WPlsPNmulqvCf8FNL09YSl6Oox07",
+      "public": true,
+      "title": "2025-06-08 - National Geographic - Cyrus le Grand - Empire perse conquête Babylone - Article.pdf",
+      "error": false
+    },
+    {
+      "id": "1IGE6C3qUn8c6EfQ40bE3s2rusQU_kVHk",
+      "public": true,
+      "title": "2026-10-12 - Codex Syro-Hexaplaris Ambrosianus - Exemplaire archivé.pdf",
+      "error": false
+    },
+    {
+      "id": "1K7uoEayaZqjvw1OAIS23dfwtKhi0mX7P",
+      "public": true,
+      "title": "2022 - RINAP 5-2 - Jeffers Novotny - Inscriptions Assurbanipal et derniers rois Assyrie 668-612 av JC.pdf",
+      "error": false
+    },
+    {
+      "id": "1aWBFIBLzFNcwGbKVH79zsFi9XVHZq5M6",
+      "public": true,
+      "title": "2012 - Constance E Gane - Êtres composites art néo-babylonien - Thèse Berkeley.pdf",
+      "error": false
+    },
+    {
+      "id": "1bVBqvFpSY6X-6pAVvCpk_Lb-_yy-wjml",
+      "public": true,
+      "title": "2026-11-08 - Université Cologne - Papyrus 967 Rahlfs - Ézéchiel Daniel Esther - Notice archivée.pdf",
+      "error": false
+    },
+    {
+      "id": "1iL_WeaKureKaoRsBjMMZxg--AOGMLxbf",
+      "public": true,
+      "title": "1911 - Encyclopaedia Britannica - Perse - Wikisource archive.pdf",
+      "error": false
+    },
+    {
+      "id": "1po721_7lWDReAnAqbLlK44VVi9OWxZQK",
+      "public": true,
+      "title": "1861 - Hemeroteca Digital - Archivo Pittoresco vol.4 no 32 - Page 253.pdf",
+      "error": false
+    },
+    {
+      "id": "1rsucTKQ6JS9pWdhhap3mvU9FVWL1GFwL",
+      "public": true,
+      "title": "2008 - Benjamin E Reynolds - Daniel 7.13-14 Old Greek - Fils de l’homme - Biblica 89-1.pdf",
+      "error": false
+    },
+    {
+      "id": "1thP30ST0Kkmm2ebwxVitmFlOTrXIRwpq",
+      "public": true,
+      "title": "1999 - García Martínez Tigchelaar - Dead Sea Scrolls Study Edition - Manuscrits Qumrân Brill.pdf",
+      "error": false
+    },
+    {
+      "id": "1twzO_mtOdI0c_sQKaRENNhYnVIaNDiHp",
+      "public": true,
+      "title": "2007 - Josette Elayi - Chronologie rois phéniciens période perse 539-333 av JC - Trans 32.pdf",
+      "error": false
+    },
+    {
+      "id": "1ueVWCYHqDBZnYkNBkbVi2n5IF_UvrVxF",
+      "public": true,
+      "title": "2026-10-12 - Daniel syriaque - Édition ancienne numérisée - Exemplaire archivé.pdf",
+      "error": false
+    }
+  ],
+  "destination": "https://etudes-langage-du-vivant.cabanasuzy.chatgpt.site/etudes/1elo8OS2uCXR2SSgArOtq6300RYrpkeff.html",
+  "public": "B05 — compléments scientifiques uniquement ; aucun contenu ni accès au carnet privé."
+}
