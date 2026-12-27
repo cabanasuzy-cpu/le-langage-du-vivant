@@ -1,0 +1,26 @@
+{
+  "version": 332,
+  "auteur": "Shoshanna SUKKOT",
+  "sources": [
+    {
+      "id": "1elo8OS2uCXR2SSgArOtq6300RYrpkeff",
+      "md5": "820a671cbfa612d6a0e2abb59f503ff9",
+      "destination": "https://etudes-langage-du-vivant.cabanasuzy.chatgpt.site/etudes/1elo8OS2uCXR2SSgArOtq6300RYrpkeff.html",
+      "sections": 31,
+      "illustrations": 5
+    },
+    {
+      "id": "1go0FUFpJCRK7boEJIXqGkYnpA2vsLmEZ",
+      "md5": "421f4d0af5b6f19cb9f7a69925ab82b9",
+      "destination": "https://etudes-langage-du-vivant.cabanasuzy.chatgpt.site/etudes/1go0FUFpJCRK7boEJIXqGkYnpA2vsLmEZ.html",
+      "notes": "locale, export/import; aucune note privée publique"
+    },
+    {
+      "id": "1EQD2CCF-IU-harD3NJl8EioYlcVIOZm2",
+      "md5": "8e84e39767c50dc77200b9c0b4b779cf",
+      "destination": "https://etudes-langage-du-vivant.cabanasuzy.chatgpt.site/cartes/1DYs0skfGFHgm0fXc_MLuEG_JU-fCNMUq.html#tp242-complement-original",
+      "action": "matrice des lectures et questions intégrées sans doublonner la carte"
+    }
+  ],
+  "codex": "S-09 Or terrestre, S-02 Pourpre, S-04 Fer et Miroir (temps prophétiques)"
+}
