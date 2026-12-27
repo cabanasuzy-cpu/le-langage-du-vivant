@@ -85,3 +85,12 @@ html body[data-lv-codex] :is(.note,.intro,.source,.eyebrow):not([style*="backgro
 html body[data-lv-codex] :is(.card,.door,.branch)[data-lv-theme^="J-"]{border-top:2px solid #FFFAFA!important}
 html body[data-lv-codex] :is(.card,.door,.branch)[data-lv-theme^="S-"]{border-top:2px solid #5A2F5F!important}
 @media print{html body[data-lv-codex] :is(p,li,dt,dd,small,label){color:#111!important}}
+
+/* Les trois colonnes restent distinctes même dans une section comparative. */
+html body[data-lv-codex] .branch:not(a)[data-lv-theme="J-02"]{background:#34558B!important;border-left:5px solid #FFFAFA!important}
+html body[data-lv-codex] .branch:not(a)[data-lv-theme="M"]{background:#101E40!important;border-left:5px solid #34558B!important;border-right:5px solid #761E2B!important}
+html body[data-lv-codex] .branch:not(a)[data-lv-theme="S-01"]{background:#761E2B!important;border-left:5px solid #5A2F5F!important}
+html body[data-lv-codex]:has(.lv-codex-badge) .lv-codex-portail{display:none!important}
+html body[data-lv-codex] figure[data-lv-theme]{border:2px solid var(--lv-accent)!important;border-radius:6px;overflow:hidden}
+html body[data-lv-codex] figure[data-lv-theme] img{outline:none}
+html body[data-lv-codex] :is(nav a,.lv-reading-toc a)[data-lv-theme]{border-inline-start:4px solid var(--lv-accent)!important}
