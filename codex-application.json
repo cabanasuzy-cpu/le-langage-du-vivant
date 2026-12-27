@@ -1,5 +1,5 @@
 {
-  "version": 329,
+  "version": 330,
   "source": "/etudes/11jjyB6f4SsHXnr70WzKp-2YH_AD0-T2V.html",
   "pages": {
     "symboles.html": {
@@ -1246,6 +1246,11 @@
       "axe": "serpent",
       "code": "S-01",
       "titre": "La semence du serpent — Strate humaine | Le Langage du Vivant"
+    },
+    "etudes/1dxSxeNCFOiD1uZ_d_uXXMqltOROe4P71.html": {
+      "axe": "serpent",
+      "code": "S-04",
+      "titre": "V15 — Souveraineté numérique — Fiche maîtresse"
     }
   },
   "controle_visuel": "Trois colonnes indépendantes, renvois thématiques et cadres des illustrations; vérification du portail public."
