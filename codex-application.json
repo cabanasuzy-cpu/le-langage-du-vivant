@@ -1,5 +1,5 @@
 {
-  "version": 330,
+  "version": 332,
   "source": "/etudes/11jjyB6f4SsHXnr70WzKp-2YH_AD0-T2V.html",
   "pages": {
     "symboles.html": {
@@ -1251,6 +1251,16 @@
       "axe": "serpent",
       "code": "S-04",
       "titre": "V15 — Souveraineté numérique — Fiche maîtresse"
+    },
+    "etudes/1elo8OS2uCXR2SSgArOtq6300RYrpkeff.html": {
+      "axe": "serpent",
+      "code": "S-09",
+      "titre": "B05 — Lion ailé, Assyrie et Babylonie"
+    },
+    "etudes/1go0FUFpJCRK7boEJIXqGkYnpA2vsLmEZ.html": {
+      "axe": "serpent",
+      "code": "S-09",
+      "titre": "B05 — Progression des 31 repères"
     }
   },
   "controle_visuel": "Trois colonnes indépendantes, renvois thématiques et cadres des illustrations; vérification du portail public."
