@@ -1105,6 +1105,27 @@
       "title": "Le Langage du Vivant — Lire les Écritures comme un corps vivant, du Jardin au Royaume",
       "branch": "05-repertoire",
       "section": "section-1"
+    },
+    {
+      "path": "pergame-rome-continuite-imperiale.html",
+      "title": "Pergame, Constantinople et Rome — continuité impériale (133 av. J.-C.–752)",
+      "branch": "04-deux-semences/serpent",
+      "section": "prophetes",
+      "drive_id": "1_U8riHEpv69hRD6SG8vBAxjCAqP3HsAQ"
+    },
+    {
+      "path": "rome-papaute-france-souverainetes.html",
+      "title": "Rome pontificale, souverainetés occidentales et France (751–1905)",
+      "branch": "04-deux-semences/serpent",
+      "section": "prophetes",
+      "drive_id": "1w2-mB2rQZkH6QRXE-eVGiTGx9XnvIvlF"
+    },
+    {
+      "path": "vaticanus-pilate-controle-textuel.html",
+      "title": "Codex Vaticanus et responsabilité de Pilate — contrôles textuels et historiques",
+      "branch": "01-createur",
+      "section": "section-1",
+      "drive_id": "1W5_gCHJNtaM7HYmUsDxljjCXOZ_AJ6DH"
     }
   ]
 }
